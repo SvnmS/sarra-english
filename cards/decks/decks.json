@@ -1,8 +1,8 @@
 [
  {
-  "id": "oxford3000",
-  "title": "Oxford 3000 Vocabulary",
-  "file": "oxford3000_vocabulary.apkg",
-  "version": "bf5d56637c1b7535c25e346f11fb97dbd5a5699210c31bdb441dd69edfb8122b"
+  "id": "english-3000-fr",
+  "title": "3000 most common English words (French → English)",
+  "file": "english-3000-common-words-fr.apkg",
+  "version": "b3f932577e01f58b7b61bbf2adcf98a334a1045cb97856aaa718dce6e7f13e69"
  }
 ]
