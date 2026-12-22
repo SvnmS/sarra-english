@@ -10,5 +10,23 @@
   "title": "Spoonfed Chinese (Mandarin sentences, English)",
   "file": "spoonfed-chinese.apkg",
   "version": "9a95ee1732b02edd9f190b10bccb6bee8ac91375e6335acfedc21a96bd947d2d"
+ },
+ {
+  "id": "english-4000-part1",
+  "title": "4000 Essential English Words - Part 1 (Book 1 unit 1 to Book 3 unit 15, units 1-75, with French)",
+  "file": "english-4000-part1.apkg",
+  "version": "0b09f76f27a33aa91136495198b3eb517860eadd0b7d0b25780502b018366f3d"
+ },
+ {
+  "id": "english-4000-part2",
+  "title": "4000 Essential English Words - Part 2 (Book 3 unit 16 to Book 5 unit 23, units 76-143, with French)",
+  "file": "english-4000-part2.apkg",
+  "version": "0a3f3a9e8ccc7519add253cd583958575f8d6ef44c71a6fc2ec022853640b92a"
+ },
+ {
+  "id": "english-4000-part3",
+  "title": "4000 Essential English Words - Part 3 (Book 5 unit 24 to Book 6 unit 30, units 144-180, with French)",
+  "file": "english-4000-part3.apkg",
+  "version": "0b9f587612c068432ab711b43d508ad7c4afe7033feaf7a8f06077dac6e5bc38"
  }
 ]
