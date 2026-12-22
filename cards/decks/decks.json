@@ -4,5 +4,11 @@
   "title": "3000 most common English words (French ⇄ English)",
   "file": "english-3000-common-words-fr.apkg",
   "version": "72888dfa6253b1a0d49ad827127b7728495956fbe705fb13b1365319c938ca98"
+ },
+ {
+  "id": "chinese-spoonfed",
+  "title": "Spoonfed Chinese (Mandarin sentences, English)",
+  "file": "spoonfed-chinese.apkg",
+  "version": "9a95ee1732b02edd9f190b10bccb6bee8ac91375e6335acfedc21a96bd947d2d"
  }
 ]
